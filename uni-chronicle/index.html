@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f1e8d4" />
+    <meta name="description" content="The Campus Chronicle — an independent university magazine for campus life, ideas, people, and the things worth remembering." />
+    <title>The Campus Chronicle — Vol. XII, No. 3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the newspaper</a>
+    <div class="reading-line" aria-hidden="true"><span id="reading-progress"></span></div>
+
+    <header class="site-header" id="site-header">
+      <a class="header-brand" href="#front-page" aria-label="The Campus Chronicle, front page">CC<span>✳</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#front-page">Front page</a>
+        <a href="#explore">Explore</a>
+        <a href="#dispatches">Dispatches</a>
+        <a href="#archive">Archive</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-right"><span class="header-issue">VOL. XII&nbsp; · &nbsp;NO. 3</span><button class="submit-link" type="button" data-open-contact>Send a story <span aria-hidden="true">↗</span></button></div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <section class="front-page paper-section" id="front-page" aria-labelledby="masthead-title">
+        <div class="masthead-wrap">
+          <div class="masthead-meta"><span>THE UNIVERSITY'S INDEPENDENT MAGAZINE</span><span class="meta-flourish">✳ &nbsp; EST. 1974 &nbsp; ✳</span><span>FREE TO READ · MADE ON CAMPUS</span></div>
+          <h1 class="masthead" id="masthead-title" aria-label="The Campus Chronicle"><span class="masthead-the">The</span> Campus <span class="masthead-last">Chronicle</span></h1>
+          <div class="dateline"><span>VOL. XII&nbsp; · &nbsp;NO. 3</span><span>WEDNESDAY, 2 DECEMBER 2026</span><span>THE PEOPLE. THE PLACE. THE PLOT.</span></div>
+        </div>
+
+        <div class="front-grid page-grid">
+          <article class="lead-story reveal">
+            <div class="story-kicker"><span class="red-rule"></span> THE LONG READ <span class="issue-dot">⁂</span> CAMPUS</div>
+            <h2><button class="headline-link" type="button" data-story="commons">A campus finds its voice in the spaces between classes</button></h2>
+            <p class="lead-deck">A library stairwell, a late-night canteen, the patch of sun outside the studio. Students tell us where campus life really happens.</p>
+            <div class="lead-byline"><span>WORDS BY MAYA SEN</span><span>8 MIN READ</span></div>
+            <figure class="lead-photo halftone-frame">
+              <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=84" alt="Students gathered across a university campus in the afternoon" fetchpriority="high" />
+              <span class="photo-stamp" aria-hidden="true">CAMPUS<br />EDITION</span>
+              <figcaption><span>01 / THE CAMPUS IS A CHARACTER, TOO</span><span>PHOTOGRAPH: THE CHRONICLE ARCHIVE</span></figcaption>
+            </figure>
+            <button class="read-arrow" type="button" data-story="commons">Read the story <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <aside class="front-briefs" aria-label="More from this issue">
+            <div class="briefs-heading"><span>IN THIS ISSUE</span><span>01—03</span></div>
+            <article class="brief-card reveal">
+              <span class="brief-category">02 &nbsp; / &nbsp; PEOPLE</span>
+              <h3><button class="headline-link" type="button" data-story="nightshift">The night-shift crew keeping the lights on</button></h3>
+              <p>Meet the people who see the university after everyone else has gone home.</p>
+              <button class="text-arrow" type="button" data-story="nightshift" aria-label="Read The night-shift crew keeping the lights on">↗</button>
+            </article>
+            <article class="brief-card reveal">
+              <span class="brief-category">03 &nbsp; / &nbsp; MINDS</span>
+              <h3><button class="headline-link" type="button" data-story="seedbank">A seed bank, a changing climate, and a very patient lab</button></h3>
+              <p>Inside the small research project asking big questions about tomorrow.</p>
+              <button class="text-arrow" type="button" data-story="seedbank" aria-label="Read A seed bank, a changing climate, and a very patient lab">↗</button>
+            </article>
+            <div class="brief-note"><span>✳</span><p>Good stories live here.<br /><em>Pass one along.</em></p><button type="button" data-open-contact>Submit a tip ↗</button></div>
+          </aside>
+        </div>
+
+        <div class="ticker" aria-label="University news ticker"><span class="ticker-label">CAMPUS WIRE</span><div class="ticker-viewport"><div class="ticker-track"><span>OPEN CALL: STUDENT PHOTOGRAPHY</span><b>✳</b><span>WINTER ISSUE NOW ON THE TABLES</span><b>✳</b><span>READ. ARGUE. PASS IT ON.</span><b>✳</b><span>OPEN CALL: STUDENT PHOTOGRAPHY</span><b>✳</b><span>WINTER ISSUE NOW ON THE TABLES</span><b>✳</b><span>READ. ARGUE. PASS IT ON.</span><b>✳</b></div></div><span class="ticker-date">02 DEC 2026</span></div>
+      </section>
+
+      <section class="explore-section paper-section" id="explore" aria-labelledby="explore-title">
+        <div class="section-intro page-grid reveal">
+          <div><span class="section-kicker">THE UNIVERSITY, IN SIX LETTERS</span><h2 id="explore-title">A place in<br /><em>progress.</em></h2></div>
+          <div class="intro-side"><span class="ornament">❦</span><p>Six ways into campus life. Choose a chapter, follow a thread, find your people. Swipe, drag, or use the arrows to turn the page.</p><span class="mono-note">SCROLL SIDEWAYS&nbsp; · &nbsp;CHOOSE A CHAPTER</span></div>
+        </div>
+
+        <div class="chapter-shell" aria-roledescription="carousel" aria-label="Explore six university magazine chapters">
+          <div class="chapter-viewport" id="chapter-viewport" tabindex="0">
+            <div class="chapter-track" id="chapter-track">
+              <article class="chapter-panel" data-chapter="0" aria-label="Chapter 1 of 6: Campus">
+                <div class="chapter-watermark" aria-hidden="true">C</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(01) &nbsp; THE GROUNDS</span><span>PLACE / ROUTINE / BELONGING</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">GATHER</span><h3>Campus</h3><p>The familiar corners, the accidental detours, the places we make our own. Start with the ground beneath your feet.</p><ul><li><button type="button" data-story="commons">The unofficial campus map</button></li><li><button type="button" data-story="nightshift">After the last lecture</button></li><li><button type="button" data-story="courtyard">A courtyard in every season</button></li></ul><button class="chapter-read" type="button" data-story="commons">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>C</strong><span>01 OF 06</span></div>
+                </div>
+              </article>
+              <article class="chapter-panel" data-chapter="1" aria-label="Chapter 2 of 6: Arts">
+                <div class="chapter-watermark" aria-hidden="true">A</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(02) &nbsp; THE MAKERS</span><span>IMAGE / SOUND / EXPRESSION</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">MAKE</span><h3>Arts</h3><p>Ideas leave the page and find a stage, a wall, a speaker, a late-night rehearsal room. Here is where the making begins.</p><ul><li><button type="button" data-story="openmic">The open-mic that outgrew the room</button></li><li><button type="button" data-story="printshop">Ink, paper, and student hands</button></li><li><button type="button" data-story="soundcheck">Soundcheck at 7:15</button></li></ul><button class="chapter-read" type="button" data-story="openmic">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>A</strong><span>02 OF 06</span></div>
+                </div>
+              </article>
+              <article class="chapter-panel" data-chapter="2" aria-label="Chapter 3 of 6: Minds">
+                <div class="chapter-watermark" aria-hidden="true">M</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(03) &nbsp; THE QUESTIONS</span><span>RESEARCH / CURIOSITY / DISCOVERY</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">WONDER</span><h3>Minds</h3><p>In the lab and out in the world, students are working on questions that don't fit neatly inside a syllabus.</p><ul><li><button type="button" data-story="seedbank">The seed bank and the slow science</button></li><li><button type="button" data-story="smallquestions">Small questions, big instruments</button></li><li><button type="button" data-story="fieldnotes">Field notes from the edge of campus</button></li></ul><button class="chapter-read" type="button" data-story="seedbank">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>M</strong><span>03 OF 06</span></div>
+                </div>
+              </article>
+              <article class="chapter-panel" data-chapter="3" aria-label="Chapter 4 of 6: People">
+                <div class="chapter-watermark" aria-hidden="true">P</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(04) &nbsp; THE NEIGHBOURS</span><span>VOICES / CRAFT / COMMUNITY</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">LISTEN</span><h3>People</h3><p>A university is a thousand lives running alongside one another. Stop for a minute. Let someone tell you theirs.</p><ul><li><button type="button" data-story="nightshift">The people who stay until morning</button></li><li><button type="button" data-story="firstgen">A first-generation field guide</button></li><li><button type="button" data-story="makers">Meet the repair-club regulars</button></li></ul><button class="chapter-read" type="button" data-story="nightshift">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>P</strong><span>04 OF 06</span></div>
+                </div>
+              </article>
+              <article class="chapter-panel" data-chapter="4" aria-label="Chapter 5 of 6: Unfiltered">
+                <div class="chapter-watermark" aria-hidden="true">U</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(05) &nbsp; THE OPINIONS</span><span>ARGUMENT / IDEAS / OPEN LETTERS</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">SPEAK</span><h3>Unfiltered</h3><p>Strong opinions, carefully held. A space for students to make a case, change their mind, or ask a sharper question.</p><ul><li><button type="button" data-story="longerbreaks">In praise of a longer lunch</button></li><li><button type="button" data-story="quietspaces">The case for quiet spaces</button></li><li><button type="button" data-story="openletter">An open letter to our future selves</button></li></ul><button class="chapter-read" type="button" data-story="longerbreaks">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>U</strong><span>05 OF 06</span></div>
+                </div>
+              </article>
+              <article class="chapter-panel" data-chapter="5" aria-label="Chapter 6 of 6: Sports">
+                <div class="chapter-watermark" aria-hidden="true">S</div><div class="chapter-inner">
+                  <div class="chapter-topline"><span>(06) &nbsp; THE PLAYERS</span><span>TEAMS / TRADITION / GRIT</span></div>
+                  <div class="chapter-copy"><span class="chapter-verb">PLAY</span><h3>Sports</h3><p>Scoreboards tell you who won. The long bus rides, the borrowed kit, and the last one to leave tell you more.</p><ul><li><button type="button" data-story="finalwhistle">One last practice before the final whistle</button></li><li><button type="button" data-story="sideline">Notes from the sideline</button></li><li><button type="button" data-story="clubteams">The club teams making room</button></li></ul><button class="chapter-read" type="button" data-story="finalwhistle">Read the chapter <span>↗</span></button></div>
+                  <div class="chapter-index"><span>THE CHRONICLE / FIELD NOTES</span><strong>S</strong><span>06 OF 06</span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="chapter-controls"><div class="chapter-counter"><span id="chapter-current">01</span><span class="counter-rule"></span><span>06</span><span class="counter-caption">CHAPTER</span></div><div class="chapter-dots" role="group" aria-label="Choose a chapter"><button type="button" class="chapter-dot is-active" aria-label="Go to chapter 1" aria-pressed="true"></button><button type="button" class="chapter-dot" aria-label="Go to chapter 2" aria-pressed="false"></button><button type="button" class="chapter-dot" aria-label="Go to chapter 3" aria-pressed="false"></button><button type="button" class="chapter-dot" aria-label="Go to chapter 4" aria-pressed="false"></button><button type="button" class="chapter-dot" aria-label="Go to chapter 5" aria-pressed="false"></button><button type="button" class="chapter-dot" aria-label="Go to chapter 6" aria-pressed="false"></button></div><div class="chapter-arrows"><button type="button" id="chapter-prev" aria-label="Previous chapter">←</button><button type="button" id="chapter-next" aria-label="Next chapter">→</button></div></div>
+        </div>
+      </section>
+
+      <section class="dispatch-section paper-section" id="dispatches" aria-labelledby="dispatch-title">
+        <div class="dispatch-heading page-grid reveal"><div><span class="section-kicker">FROM THE EDITORS' DESK</span><h2 id="dispatch-title">Dispatches<br /><em>worth keeping.</em></h2></div><p>Reported slowly, read with a cup of something warm, and passed to a friend. A few stories from the current issue.</p></div>
+        <div class="dispatch-grid page-grid">
+          <article class="dispatch-card dispatch-feature reveal"><figure class="dispatch-image image-library"><img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1100&q=82" alt="A quiet university library lined with books" loading="lazy" /><span class="image-label">MINDS / 06:40 PM</span></figure><div class="dispatch-meta"><span>RESEARCH NOTE</span><span>06 MIN</span></div><h3><button class="headline-link" type="button" data-story="seedbank">A seed bank, a changing climate, and a very patient lab</button></h3><p>The student researchers collecting tomorrow's answers, one carefully labelled envelope at a time.</p><button class="read-arrow" type="button" data-story="seedbank">Read dispatch <span>↗</span></button></article>
+          <article class="dispatch-card reveal"><figure class="dispatch-image image-stage"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=82" alt="An intimate theatre stage lit before a performance" loading="lazy" /><span class="image-label">ARTS / IN REHEARSAL</span></figure><div class="dispatch-meta"><span>BACKSTAGE</span><span>04 MIN</span></div><h3><button class="headline-link" type="button" data-story="openmic">The open-mic that outgrew the room</button></h3><p>One borrowed speaker became a standing-room-only Thursday ritual.</p><button class="text-arrow" type="button" data-story="openmic" aria-label="Read The open-mic that outgrew the room">↗</button></article>
+          <article class="dispatch-card reveal"><figure class="dispatch-image image-courtyard"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=82" alt="A university building in late afternoon light" loading="lazy" /><span class="image-label">CAMPUS / THE LONG WAY</span></figure><div class="dispatch-meta"><span>PHOTO ESSAY</span><span>03 MIN</span></div><h3><button class="headline-link" type="button" data-story="courtyard">The long way back from class</button></h3><p>Why the best route is the one with two extra turns and no particular hurry.</p><button class="text-arrow" type="button" data-story="courtyard" aria-label="Read The long way back from class">↗</button></article>
+        </div>
+        <div class="dispatch-footer page-grid"><span>THREE OF THE THINGS WE'RE READING THIS WEEK</span><button type="button" data-open-contact>Have a lead? Send it in <span>↗</span></button></div>
+      </section>
+
+      <section class="archive-section paper-section" id="archive" aria-labelledby="archive-title">
+        <div class="archive-heading page-grid reveal"><div><span class="section-kicker">BACK ISSUES / OPEN SHELF</span><h2 id="archive-title">The archive<br /><em>is still open.</em></h2></div><p>Old campus days, new eyes. Turn over a past issue and see what the university was talking about then.</p></div>
+        <div class="archive-shelf page-grid">
+          <button class="issue-card issue-one" type="button" data-issue="Autumn 2026" data-story="issue-autumn"><span class="issue-index">VOL. XII &nbsp; / &nbsp; 02</span><span class="issue-cover-name">The Campus<br /><em>Chronicle</em></span><span class="issue-cover-mark">THE<br />MAKERS<br />ISSUE</span><span class="issue-cover-date">AUTUMN / 2026</span><span class="issue-tilt-star">✳</span></button>
+          <button class="issue-card issue-two" type="button" data-issue="Spring 2026" data-story="issue-spring"><span class="issue-index">VOL. XII &nbsp; / &nbsp; 01</span><span class="issue-cover-name">The Campus<br /><em>Chronicle</em></span><span class="issue-cover-mark">NEW<br />GROUND</span><span class="issue-cover-date">SPRING / 2026</span><span class="issue-tilt-star">❦</span></button>
+          <button class="issue-card issue-three" type="button" data-issue="Winter 2025" data-story="issue-winter"><span class="issue-index">VOL. XI &nbsp; / &nbsp; 04</span><span class="issue-cover-name">The Campus<br /><em>Chronicle</em></span><span class="issue-cover-mark">AFTER<br />HOURS</span><span class="issue-cover-date">WINTER / 2025</span><span class="issue-tilt-star">⁂</span></button>
+          <div class="archive-note"><span class="archive-note-rule"></span><span class="archive-note-flower">❧</span><p>Every issue is a small time capsule.</p><span class="mono-note">CLICK A COVER TO OPEN ITS NOTE</span></div>
+        </div>
+      </section>
+
+      <section class="about-section paper-section" id="about" aria-labelledby="about-title">
+        <div class="about-grid page-grid">
+          <div class="about-copy reveal"><span class="section-kicker">A STAFF BOX, NOT A SECRET</span><h2 id="about-title">A few people<br />with <em>notebooks.</em></h2><p class="about-deck">The Campus Chronicle is a student-run magazine about the place we share and the lives happening inside it. We report with care, edit with curiosity, and believe a campus story deserves the same attention as any other.</p><span class="ornament about-ornament">★ &nbsp; ★ &nbsp; ★</span></div>
+          <div class="staff-box reveal"><div class="staff-box-title"><span>THE STAFF BOX</span><span>ISSUE 03 / 2026</span></div><div class="staff-row"><span>EDITOR IN CHIEF</span><b>MAYA SEN</b></div><div class="staff-row"><span>MANAGING EDITOR</span><b>ARJUN RAO</b></div><div class="staff-row"><span>ARTS & CULTURE</span><b>LEENA DAS</b></div><div class="staff-row"><span>PHOTO EDITOR</span><b>NOAH KAPOOR</b></div><div class="staff-row"><span>DESIGN & PRODUCTION</span><b>THE WHOLE ROOM</b></div><div class="staff-message"><span>⁂</span><p>Have a story? A correction? A counterpoint?<br /><button type="button" data-open-contact>Our door is open. Write to us ↗</button></p></div></div>
+        </div>
+      </section>
+
+      <section class="closing-note paper-section"><span class="closing-flourish">❦</span><p>Made with ink, time,<br />and a little <em>campus dust.</em></p><span class="closing-rule"></span><button type="button" data-open-contact>PLACE A STORY ON OUR DESK <b>↗</b></button></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid page-grid"><div class="footer-name"><span class="footer-mark">The Campus Chronicle</span><span>AN INDEPENDENT UNIVERSITY MAGAZINE</span></div><div class="footer-col"><span class="footer-label">FIND YOUR WAY</span><a href="#explore">Explore the chapters</a><a href="#dispatches">Latest dispatches</a><a href="#archive">Back issues</a></div><div class="footer-col"><span class="footer-label">GET IN TOUCH</span><button type="button" data-open-contact>Send a story</button><a href="mailto:editor@campuschronicle.example">editor@campuschronicle.example</a><a href="#about">Meet the staff</a></div><div class="footer-col footer-address"><span class="footer-label">THE COLOPHON</span><p>Printed on pixels at the university, for everyone who calls it a place.</p><span>VOL. XII &nbsp; · &nbsp; NO. 3 &nbsp; · &nbsp; DEC 2026</span></div></div>
+      <div class="footer-bottom"><span>© 2026 THE CAMPUS CHRONICLE</span><span>READ WELL. LOOK CLOSER. PASS IT ON. &nbsp; ✳</span><a href="#front-page">BACK TO THE FRONT PAGE ↑</a></div>
+    </footer>
+
+    <dialog class="article-dialog" id="article-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="Close story">×</button><div class="dialog-scroll"><div class="dialog-kicker" id="dialog-kicker">THE LONG READ &nbsp; · &nbsp; CAMPUS</div><h2 id="dialog-title">A campus finds its voice in the spaces between classes</h2><p class="dialog-deck" id="dialog-deck"></p><div class="dialog-byline" id="dialog-byline">WORDS BY THE CHRONICLE &nbsp; · &nbsp; 8 MIN READ</div><figure class="dialog-photo"><img id="dialog-image" src="" alt="" /><figcaption id="dialog-caption">FIELD NOTES / THE CHRONICLE ARCHIVE</figcaption></figure><div class="article-body" id="dialog-body"></div><div class="dialog-endnote"><span>⁂</span><p>Good reporting starts with a conversation.<br /><button type="button" data-open-contact>Send us a note ↗</button></p></div></div></dialog>
+
+    <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title"><button class="dialog-close" type="button" aria-label="Close submission panel">×</button><div class="contact-panel"><span class="section-kicker">THE EDITORS' DESK / OPEN</span><span class="contact-flourish">❦</span><h2 id="contact-title">Put a story<br /><em>on our desk.</em></h2><p>Have a lead, a correction, or a story you'd like to tell? Leave us a note. This demo keeps your message in your browser and does not send it anywhere.</p><form id="contact-form"><label for="contact-name">YOUR NAME</label><input id="contact-name" name="name" autocomplete="name" placeholder="What should we call you?" required /><label for="contact-email">EMAIL ADDRESS</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="Where can we write back?" required /><label for="contact-message">YOUR NOTE</label><textarea id="contact-message" name="message" rows="4" placeholder="A few words to start us off…" required></textarea><button class="submit-story" type="submit">Leave it on the desk <span>↗</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></form><span class="contact-address">OR WRITE TO &nbsp; EDITOR@CAMPUSCHRONICLE.EXAMPLE</span></div></dialog>
+  </body>
+</html>
+
